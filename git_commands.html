@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Команди Git</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="lab-page">
+    <header class="site-header">
+        <div><a class="site-title" href="index.html">Мій особистий блог</a><br>Михайло Діденко</div>
+        <nav aria-label="Навігація">
+            <a href="index.html">Макети</a>
+            <a href="register.html">Реєстрація</a>
+            <a href="git_commands.html">Команди Git</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Команди Git</h1>
+        <div class="command-columns">
+            <section class="command-column">
+                <h2>Створення репозиторію</h2>
+                <dl>
+                    <dt>Створити локальний репозиторій</dt>
+                    <dd><code>git init [project name]</code></dd>
+                    <dt>Клонувати наявний репозиторій</dt>
+                    <dd><code>git clone my_url</code></dd>
+                </dl>
+                <h2>Перегляд репозиторію</h2>
+                <dl>
+                    <dt>Переглянути стан файлів</dt>
+                    <dd><code>git status</code></dd>
+                    <dt>Показати зміни поза індексом</dt>
+                    <dd><code>git diff</code></dd>
+                    <dt>Показати зміни в індексі</dt>
+                    <dd><code>git diff --cached</code></dd>
+                    <dt>Порівняти робочі файли з останнім комітом</dt>
+                    <dd><code>git diff HEAD</code></dd>
+                    <dt>Порівняти два коміти</dt>
+                    <dd><code>git diff commit1 commit2</code></dd>
+                    <dt>Переглянути авторів рядків файлу</dt>
+                    <dd><code>git blame [file]</code></dd>
+                    <dt>Переглянути коміт або версію файлу</dt>
+                    <dd><code>git show [commit]:[file]</code></dd>
+                    <dt>Переглянути історію комітів</dt>
+                    <dd><code>git log</code></dd>
+                    <dt>Переглянути історію змін файлу або папки</dt>
+                    <dd><code>git log -p [file/directory]</code></dd>
+                </dl>
+            </section>
+            <section class="command-column">
+                <h2>Робота з гілками</h2>
+                <dl>
+                    <dt>Перелічити локальні гілки</dt>
+                    <dd><code>git branch</code></dd>
+                    <dt>Перелічити локальні й віддалені гілки</dt>
+                    <dd><code>git branch -av</code></dd>
+                    <dt>Перейти до гілки</dt>
+                    <dd><code>git checkout my_branch</code></dd>
+                    <dt>Створити гілку</dt>
+                    <dd><code>git branch new_branch</code></dd>
+                    <dt>Видалити локальну гілку після об’єднання</dt>
+                    <dd><code>git branch -d my_branch</code></dd>
+                    <dt>Перейти до branch_b та об’єднати її з branch_a</dt>
+                    <dd><code>git checkout branch_b<br>git merge branch_a</code></dd>
+                    <dt>Позначити поточний коміт тегом</dt>
+                    <dd><code>git tag my_tag</code></dd>
+                </dl>
+            </section>
+            <section class="command-column">
+                <h2>Внесення змін</h2>
+                <dl>
+                    <dt>Додати файл до індексу</dt>
+                    <dd><code>git add [file]</code></dd>
+                    <dt>Додати зміни в поточній папці до індексу</dt>
+                    <dd><code>git add .</code></dd>
+                    <dt>Зберегти підготовлені зміни в коміті</dt>
+                    <dd><code>git commit -m &quot;commit message&quot;</code></dd>
+                    <dt>Закомітити зміни у відстежуваних файлах</dt>
+                    <dd><code>git commit -am &quot;commit message&quot;</code></dd>
+                    <dt>Прибрати файл з індексу й залишити зміни</dt>
+                    <dd><code>git reset [file]</code></dd>
+                    <dt>Повернути індекс і файли до останнього коміту. Незбережені зміни буде втрачено</dt>
+                    <dd><code>git reset --hard</code></dd>
+                </dl>
+            </section>
+            <section class="command-column">
+                <h2>Синхронізація</h2>
+                <dl>
+                    <dt>Отримати зміни з віддаленого репозиторію</dt>
+                    <dd><code>git fetch</code></dd>
+                    <dt>Отримати й інтегрувати зміни</dt>
+                    <dd><code>git pull</code></dd>
+                    <dt>Отримати зміни й перенести поверх них локальні коміти</dt>
+                    <dd><code>git pull --rebase</code></dd>
+                    <dt>Відправити локальні коміти</dt>
+                    <dd><code>git push</code></dd>
+                </dl>
+                <h2>Довідка</h2>
+                <dl>
+                    <dt>Відкрити довідку для вибраної команди</dt>
+                    <dd><code>git command --help</code></dd>
+                </dl>
+            </section>
+        </div>
+    </main>
+    <footer>Діденко Михайло Якович, група 305-ТН</footer>
+</body>
+</html>
